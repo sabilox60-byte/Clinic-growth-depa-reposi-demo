@@ -68,10 +68,12 @@ export default function Footer() {
         </div>
 
         <div className="footer-fine">
-          <span>{t("ft_copy")}</span>
+          <span>{t("ft_copy")} · CLINIC GROWTH DEPARTMENT LTD · Co. 17201670 · England &amp; Wales</span>
           <div className="footer-fine-links">
-            <a href="#">{t("ft_priv")}</a>
-            <a href="#">{t("ft_terms")}</a>
+            <a href={`/${locale}/privacy`}>{t("ft_priv")}</a>
+            <a href={`/${locale}/terms`}>{t("ft_terms")}</a>
+            <a href={`/${locale}/cookies`}>Cookies</a>
+            <a href={`/${locale}/refund`}>Refunds</a>
           </div>
         </div>
       </div>
