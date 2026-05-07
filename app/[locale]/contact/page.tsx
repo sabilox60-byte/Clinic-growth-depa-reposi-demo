@@ -13,7 +13,7 @@ function ContactForm() {
   const t = useTranslations();
   const [sent, setSent] = useState(false);
   const [fields, setFields] = useState({
-    name: "", clinic: "", city: "", web: "", ig: "", challenge: "",
+    name: "", clinic: "", city: "", web: "", challenge: "",
   });
 
   const handleSubmit = (e: React.FormEvent) => {
@@ -24,7 +24,6 @@ Name: ${fields.name}
 Clinic: ${fields.clinic}
 City: ${fields.city}
 Website: ${fields.web || "—"}
-Instagram: ${fields.ig || "—"}
 
 Challenge: ${fields.challenge}`;
     window.open(whatsappUrl(body), "_blank");
@@ -58,7 +57,6 @@ Challenge: ${fields.challenge}`;
         { key: "clinic", label: t("co_f_clinic"), ph: t("co_f_clinic_ph"), required: true },
         { key: "city", label: t("co_f_city"), ph: t("co_f_city_ph"), required: true },
         { key: "web", label: t("co_f_web"), ph: t("co_f_web_ph"), required: false },
-        { key: "ig", label: t("co_f_ig"), ph: t("co_f_ig_ph"), required: false },
       ].map((f) => (
         <div key={f.key} className="field">
           <label>{f.label}{f.required && " *"}</label>

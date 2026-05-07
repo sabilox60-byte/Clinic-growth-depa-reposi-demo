@@ -61,8 +61,6 @@ export default function Footer() {
                   hello@clinic-growth-department.com
                 </a>
               </li>
-              <li><a href="#">{t("ft_ig")}</a></li>
-              <li><a href="#">{t("ft_li")}</a></li>
             </ul>
           </div>
         </div>
