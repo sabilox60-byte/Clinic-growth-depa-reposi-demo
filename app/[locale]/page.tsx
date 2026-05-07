@@ -229,7 +229,7 @@ function InsideSystemsSection() {
               <div className="discipline">
                 <span className="dnum">01</span>
                 <h4>WhatsApp-First Booking Funnel</h4>
-                <p>Smart deep links, prefilled messages, department-specific routing. Reduces friction from interest to booking by 70%+.</p>
+                <p>Smart deep links, prefilled messages, department-specific routing. Reduces friction from interest to booking — measurably.</p>
               </div>
               <div className="discipline">
                 <span className="dnum">02</span>

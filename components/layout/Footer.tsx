@@ -68,7 +68,7 @@ export default function Footer() {
         </div>
 
         <div className="footer-fine">
-          <span>{t("ft_copy")} · CLINIC GROWTH DEPARTMENT LTD · Co. 17201670 · England &amp; Wales</span>
+          <span>© 2026 Clinic Growth Department · Operated by CLINIC GROWTH DEPARTEMENT LTD · Company No. 17201670 · Registered in England &amp; Wales</span>
           <div className="footer-fine-links">
             <a href={`/${locale}/privacy`}>{t("ft_priv")}</a>
             <a href={`/${locale}/terms`}>{t("ft_terms")}</a>

@@ -22,7 +22,7 @@ export default function PrivacyPage() {
 
           <div className="legal-body">
             <p>
-              This Privacy Policy explains how <strong>CLINIC GROWTH DEPARTMENT LTD</strong>{" "}
+              This Privacy Policy explains how <strong>CLINIC GROWTH DEPARTEMENT LTD</strong>{" "}
               (company number <strong>17201670</strong>), registered at 71-75 Shelton Street,
               Covent Garden, London, WC2H 9JQ, United Kingdom, collects, uses, and protects your
               personal data when you use our website or engage our services.
@@ -30,7 +30,7 @@ export default function PrivacyPage() {
 
             <h2>1. Who we are</h2>
             <p>
-              We are CLINIC GROWTH DEPARTMENT LTD, a B2B digital marketing agency registered in
+              We are CLINIC GROWTH DEPARTEMENT LTD, a B2B digital marketing agency registered in
               England and Wales. We provide SEO, website development, social media strategy, and
               booking automation services to aesthetic clinics in the GCC region.
             </p>
@@ -118,7 +118,7 @@ export default function PrivacyPage() {
 
             <h2>11. Contact</h2>
             <p>
-              CLINIC GROWTH DEPARTMENT LTD<br />
+              CLINIC GROWTH DEPARTEMENT LTD<br />
               71-75 Shelton Street, Covent Garden, London, WC2H 9JQ, United Kingdom<br />
               Company number: 17201670<br />
               Email: <a href="mailto:hello@clinic-growth-department.com">hello@clinic-growth-department.com</a>

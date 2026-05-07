@@ -1,6 +1,5 @@
 import { getTranslations } from "next-intl/server";
 import { useTranslations } from "next-intl";
-import Image from "next/image";
 import type { Metadata } from "next";
 import Nav from "@/components/layout/Nav";
 import Footer from "@/components/layout/Footer";
@@ -36,41 +35,39 @@ function AboutHero() {
   );
 }
 
-function FounderSection() {
-  const t = useTranslations();
+function WhoWeAreSection() {
   return (
     <section className="section section--alt">
       <div className="container">
-        <Overline>{t("ab_founder_overline")}</Overline>
-        <div className="founder-grid">
-          <div className="founder-portrait">
-            <Image
-              src="/founder-portrait.jpg"
-              alt={t("ab_founder_name")}
-              fill
-              style={{ objectFit: "cover", objectPosition: "center top" }}
-              sizes="(max-width: 1024px) 100vw, 360px"
-            />
-          </div>
-          <div>
-            <h2 className="serif-h2" style={{ marginBottom: 6 }}>{t("ab_founder_name")}</h2>
-            <p style={{ fontFamily: "var(--font-display)", fontStyle: "italic", fontSize: 17, color: "var(--gold-3)", marginBottom: 28 }}>
-              {t("ab_founder_role")}
-            </p>
-            <p className="lead" style={{ fontSize: 16, marginBottom: 20 }}>{t("ab_founder_p1")}</p>
-            <p className="lead" style={{ fontSize: 16 }}>{t("ab_founder_p2")}</p>
-            <div style={{ marginTop: 32, display: "flex", flexDirection: "column", gap: 10 }}>
-              {[
-                [t("ab_based"), t("ab_based_v")],
-                [t("ab_langs"), t("ab_langs_v")],
-                [t("ab_speaks"), t("ab_speaks_v")],
-              ].map(([label, value], i) => (
-                <div key={i} style={{ display: "flex", gap: 16, fontSize: 14, borderTop: "1px solid var(--border-subtle)", paddingTop: 10 }}>
-                  <span style={{ color: "var(--slate-3)", letterSpacing: "0.06em", textTransform: "uppercase", fontSize: 11, fontWeight: 500, minWidth: 80 }}>{label}</span>
-                  <span style={{ color: "var(--navy-1)" }}>{value}</span>
-                </div>
-              ))}
-            </div>
+        <Overline>Who we are</Overline>
+        <div style={{ maxWidth: 820 }}>
+          <h2 className="serif-h2">
+            A focused growth studio built{" "}
+            <em style={{ fontStyle: "italic", color: "var(--gold-3)" }}>specifically for aesthetic clinics.</em>
+          </h2>
+          <p className="lead" style={{ fontSize: 16, marginBottom: 20 }}>
+            Clinic Growth Department is a B2B digital marketing agency operating across the GCC.
+            We work exclusively with aesthetic clinics — not e-commerce, not restaurants, not
+            startups. That focus is what lets us move faster, speak the right language, and
+            deliver work that actually converts patients.
+          </p>
+          <p className="lead" style={{ fontSize: 16, marginBottom: 32 }}>
+            We combine senior strategic thinking with AI-powered production to give clinics access
+            to the kind of growth infrastructure that used to require a full in-house team. Small
+            by design. Serious about results.
+          </p>
+          <div style={{ display: "flex", flexDirection: "column", gap: 10 }}>
+            {[
+              ["Focus", "Aesthetic clinics in the GCC — exclusively"],
+              ["Languages", "English · Arabic · French"],
+              ["Markets", "Saudi Arabia · UAE · Qatar · Kuwait · Bahrain · Oman"],
+              ["Legal", "CLINIC GROWTH DEPARTEMENT LTD · Co. 17201670 · England & Wales"],
+            ].map(([label, value], i) => (
+              <div key={i} style={{ display: "flex", gap: 16, fontSize: 14, borderTop: "1px solid var(--border-subtle)", paddingTop: 10 }}>
+                <span style={{ color: "var(--slate-3)", letterSpacing: "0.06em", textTransform: "uppercase", fontSize: 11, fontWeight: 500, minWidth: 100 }}>{label}</span>
+                <span style={{ color: "var(--navy-1)" }}>{value}</span>
+              </div>
+            ))}
           </div>
         </div>
       </div>
@@ -156,13 +153,13 @@ function TeamSection() {
             <div className="role-num">01</div>
             <h3>Strategy &amp; Execution Lead</h3>
             <p className="role-meta">Founder · ex-European e-commerce</p>
-            <p>8 years scaling DTC brands. Direct involvement in every clinic engagement. Quarterly strategy reviews on the Domination tier are with the founder, personally.</p>
+            <p>Background in scaling DTC brands across European markets. Direct involvement in every clinic engagement — no hand-off to junior staff.</p>
           </article>
 
           <article className="team-role">
             <div className="role-num">02</div>
             <h3>Search Specialist</h3>
-            <p className="role-meta">GCC-based · 4+ years</p>
+            <p className="role-meta">GCC-based · Saudi &amp; UAE markets</p>
             <p>Local SEO operator focused on Saudi and UAE search behavior specifically. Bilingual keyword strategy + technical SEO execution.</p>
           </article>
 
@@ -311,7 +308,7 @@ export default function AboutPage() {
       <Nav />
       <main className="page-enter">
         <AboutHero />
-        <FounderSection />
+        <WhoWeAreSection />
         <HowWeDeliverSection />
         <TeamSection />
         <WhySection />

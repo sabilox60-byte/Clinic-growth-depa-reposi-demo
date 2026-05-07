@@ -23,7 +23,7 @@ export default function TermsPage() {
           <div className="legal-body">
             <p>
               These Terms of Service govern your engagement with{" "}
-              <strong>CLINIC GROWTH DEPARTMENT LTD</strong> (company number{" "}
+              <strong>CLINIC GROWTH DEPARTEMENT LTD</strong> (company number{" "}
               <strong>17201670</strong>), registered in England and Wales at 71-75 Shelton Street,
               Covent Garden, London, WC2H 9JQ, United Kingdom.
             </p>
@@ -122,7 +122,7 @@ export default function TermsPage() {
 
             <h2>10. Contact</h2>
             <p>
-              CLINIC GROWTH DEPARTMENT LTD<br />
+              CLINIC GROWTH DEPARTEMENT LTD<br />
               71-75 Shelton Street, Covent Garden, London, WC2H 9JQ, United Kingdom<br />
               Company number: 17201670<br />
               Email: <a href="mailto:hello@clinic-growth-department.com">hello@clinic-growth-department.com</a>

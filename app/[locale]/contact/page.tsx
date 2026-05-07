@@ -147,6 +147,18 @@ export default function ContactPage() {
           <div className="container">
             <h2 className="serif-h2" style={{ marginBottom: 40 }}>{t("co_direct")}</h2>
             <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(200px, 1fr))", gap: 32 }}>
+              {/* Legal entity */}
+              <div>
+                <div className="overline" style={{ marginBottom: 12 }}>Legal</div>
+                <p style={{ fontSize: 13, color: "var(--slate-2)", lineHeight: 1.8, margin: 0 }}>
+                  Legal Entity: CLINIC GROWTH DEPARTEMENT LTD<br />
+                  Company No. 17201670<br />
+                  Registered in England &amp; Wales<br />
+                  Registered Office: 71-75 Shelton Street,<br />
+                  Covent Garden, London, WC2H 9JQ,<br />
+                  United Kingdom
+                </p>
+              </div>
               {/* Hours */}
               <div>
                 <div className="overline" style={{ marginBottom: 12 }}>{t("co_hours")}</div>
