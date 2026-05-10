@@ -87,6 +87,7 @@ function ServicesSection() {
       sub: t("svc1_sub"),
       bullets: [t("svc1_b1"), t("svc1_b2"), t("svc1_b3")],
       href: "/services#search",
+      image: "/images/service-search.jpg",
       icon: (
         <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round">
           <circle cx="11" cy="11" r="8" /><path d="m21 21-4.35-4.35" />
@@ -99,6 +100,7 @@ function ServicesSection() {
       sub: t("svc2_sub"),
       bullets: [t("svc2_b1"), t("svc2_b2"), t("svc2_b3")],
       href: "/services#trust",
+      image: "/images/service-trust.jpg",
       icon: (
         <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round">
           <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
@@ -111,6 +113,7 @@ function ServicesSection() {
       sub: t("svc3_sub"),
       bullets: [t("svc3_b1"), t("svc3_b2"), t("svc3_b3")],
       href: "/services#booking",
+      image: "/images/service-booking.jpg",
       icon: (
         <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round">
           <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z" />
@@ -127,15 +130,28 @@ function ServicesSection() {
         <p className="lead">{t("svc_lead")}</p>
         <div className="svc3-grid">
           {services.map((s, i) => (
-            <div key={i} className="svc3-card">
-              <div className="icon-wrap">{s.icon}</div>
-              <div className="overline" style={{ margin: 0 }}>{s.label}</div>
-              <h3>{s.title}</h3>
-              <p className="one-line">{s.sub}</p>
-              <ul>
-                {s.bullets.map((b, j) => <li key={j}>{b}</li>)}
-              </ul>
-              <a href={s.href} className="learn">{t("cta_learn_more")}</a>
+            <div key={i} className="svc3-card" style={{ overflow: "hidden", padding: 0, display: "flex", flexDirection: "column" }}>
+              <div
+                style={{
+                  width: "100%",
+                  aspectRatio: "16 / 10",
+                  backgroundImage: `url(${s.image})`,
+                  backgroundSize: "cover",
+                  backgroundPosition: "center",
+                  borderBottom: "1px solid rgba(184,147,90,0.18)",
+                }}
+                aria-hidden
+              />
+              <div style={{ padding: 28, display: "flex", flexDirection: "column", gap: 12, flex: 1 }}>
+                <div className="icon-wrap">{s.icon}</div>
+                <div className="overline" style={{ margin: 0 }}>{s.label}</div>
+                <h3>{s.title}</h3>
+                <p className="one-line">{s.sub}</p>
+                <ul>
+                  {s.bullets.map((b, j) => <li key={j}>{b}</li>)}
+                </ul>
+                <a href={s.href} className="learn" style={{ marginTop: "auto" }}>{t("cta_learn_more")}</a>
+              </div>
             </div>
           ))}
         </div>
@@ -299,46 +315,42 @@ function ProofSection() {
           <strong>{t("proof_lead_strong")}</strong>
           {t("proof_lead_post")}
         </p>
-        <div className="case-reveal">
-          {/* Before */}
-          <div className="case-frame before">
-            <div className="frame-label">{t("proof_before")}</div>
-            <div className="mock-site old">
-              <div className="old-header">{t("mock_alh")}</div>
-              <div className="old-nav">
-                <span>{t("mock_home")}</span>
-                <span>{t("mock_about")}</span>
-                <span>{t("mock_services")}</span>
-                <span>{t("mock_contact")}</span>
-              </div>
-              <div className="old-blob" />
-              <div className="old-line" />
-              <div className="old-line short" />
-              <div className="old-line" />
-              <div className="old-line short" />
-            </div>
-          </div>
-          {/* After */}
-          <div className="case-frame">
-            <div className="frame-label">{t("proof_after")}</div>
-            <div className="mock-site new">
-              <div className="new-top">
-                <div className="new-brand">{t("mock_alh").split(" ").slice(0,2).join(" ")} <span>·</span> {t("mock_alh").split(" ").slice(2).join(" ")}</div>
-                <div className="new-nav">
-                  <span>{t("mock_treatments")}</span>
-                  <span>{t("mock_doctors")}</span>
-                  <span>{t("mock_book")}</span>
-                </div>
-              </div>
-              <div className="new-h">Anti-aging refined<br />over twenty years.</div>
-              <div className="new-sub">GCC · Premium Aesthetic Clinic</div>
-              <div className="new-pill">{t("mock_book")} →</div>
-              <div className="new-imgs">
-                <div /><div />
-              </div>
-            </div>
-          </div>
-        </div>
+        <figure
+          style={{
+            margin: "40px 0 0",
+            borderRadius: 16,
+            overflow: "hidden",
+            boxShadow: "0 24px 64px -16px rgba(10,31,46,0.18), 0 0 0 1px rgba(184,147,90,0.18)",
+            position: "relative",
+          }}
+        >
+          <img
+            src="/images/case-transformation.jpg"
+            alt="Methodology in practice — the careful uncovering of the institution beneath every dated digital presence"
+            loading="lazy"
+            style={{ width: "100%", height: "auto", display: "block" }}
+          />
+          <figcaption
+            style={{
+              position: "absolute",
+              top: 16,
+              left: 16,
+              right: 16,
+              display: "flex",
+              justifyContent: "space-between",
+              fontFamily: "var(--font-display, serif)",
+              fontStyle: "italic",
+              fontSize: 13,
+              color: "rgba(248,246,240,0.92)",
+              textShadow: "0 1px 4px rgba(10,31,46,0.6)",
+              letterSpacing: "0.04em",
+              pointerEvents: "none",
+            }}
+          >
+            <span>{t("proof_before")}</span>
+            <span>{t("proof_after")}</span>
+          </figcaption>
+        </figure>
         <p style={{ marginTop: 32, fontSize: 14, color: "var(--slate-2)" }}>
           {t("proof_summary")} · <em style={{ fontFamily: "var(--font-display)", fontStyle: "italic" }}>{t("proof_currently")}</em>
         </p>
@@ -386,6 +398,25 @@ function CtaSection() {
   );
 }
 
+function OrchestrationStrip() {
+  return (
+    <section
+      aria-hidden
+      style={{
+        position: "relative",
+        width: "100%",
+        height: "clamp(180px, 24vw, 280px)",
+        backgroundImage: "url(/images/orchestration-layer.jpg)",
+        backgroundSize: "cover",
+        backgroundPosition: "center",
+        backgroundRepeat: "no-repeat",
+        borderTop: "1px solid rgba(184,147,90,0.18)",
+        borderBottom: "1px solid rgba(184,147,90,0.18)",
+      }}
+    />
+  );
+}
+
 export default function HomePage() {
   return (
     <>
@@ -396,6 +427,7 @@ export default function HomePage() {
         <DemoSection />
         <ServicesSection />
         <InsideSystemsSection />
+        <OrchestrationStrip />
         <WhySection />
         <ProofSection />
         <ProcessSection />

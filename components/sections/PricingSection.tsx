@@ -114,9 +114,10 @@ export default function PricingSection() {
             <div className="tier-name">{t("pr_t3_name")}</div>
             <div className="tier-tag">{t("pr_t3_tag")}</div>
             <div className="tier-price-block">
-              <div className="tier-price-label">&nbsp;</div>
+              <div className="tier-price-label">{t("pr_starting")}</div>
               <div className="tier-price-row">
-                <div className="tier-price-num italic">{t("pr_custom")}</div>
+                <div className="tier-price-num">{t("pr_t3_price")}</div>
+                <div className="tier-price-suffix">{t("pr_plus_retainer")}</div>
               </div>
             </div>
             <ul className="tier-list">

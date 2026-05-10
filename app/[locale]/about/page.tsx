@@ -40,34 +40,113 @@ function WhoWeAreSection() {
     <section className="section section--alt">
       <div className="container">
         <Overline>Who we are</Overline>
-        <div style={{ maxWidth: 820 }}>
-          <h2 className="serif-h2">
-            A focused growth studio built{" "}
-            <em style={{ fontStyle: "italic", color: "var(--gold-3)" }}>specifically for aesthetic clinics.</em>
-          </h2>
-          <p className="lead" style={{ fontSize: 16, marginBottom: 20 }}>
-            Clinic Growth Department is a B2B digital marketing agency operating across the GCC.
-            We work exclusively with aesthetic clinics — not e-commerce, not restaurants, not
-            startups. That focus is what lets us move faster, speak the right language, and
-            deliver work that actually converts patients.
-          </p>
-          <p className="lead" style={{ fontSize: 16, marginBottom: 32 }}>
-            We combine senior strategic thinking with AI-powered production to give clinics access
-            to the kind of growth infrastructure that used to require a full in-house team. Small
-            by design. Serious about results.
-          </p>
-          <div style={{ display: "flex", flexDirection: "column", gap: 10 }}>
-            {[
-              ["Focus", "Aesthetic clinics in the GCC — exclusively"],
-              ["Languages", "English · Arabic · French"],
-              ["Markets", "Saudi Arabia · UAE · Qatar · Kuwait · Bahrain · Oman"],
-              ["Legal", "CLINIC GROWTH DEPARTEMENT LTD · Co. 17201670 · England & Wales"],
-            ].map(([label, value], i) => (
-              <div key={i} style={{ display: "flex", gap: 16, fontSize: 14, borderTop: "1px solid var(--border-subtle)", paddingTop: 10 }}>
-                <span style={{ color: "var(--slate-3)", letterSpacing: "0.06em", textTransform: "uppercase", fontSize: 11, fontWeight: 500, minWidth: 100 }}>{label}</span>
-                <span style={{ color: "var(--navy-1)" }}>{value}</span>
-              </div>
-            ))}
+        <div
+          style={{
+            display: "grid",
+            gridTemplateColumns: "minmax(0, 1.05fr) minmax(0, 0.95fr)",
+            gap: 56,
+            alignItems: "center",
+          }}
+          className="who-we-are-grid"
+        >
+          <div>
+            <h2 className="serif-h2">
+              A focused growth function built{" "}
+              <em style={{ fontStyle: "italic", color: "var(--gold-3)" }}>specifically for premium GCC aesthetic + dental clinics.</em>
+            </h2>
+            <p className="lead" style={{ fontSize: 16, marginBottom: 20 }}>
+              Clinic Growth Department is not an agency. We are an embedded growth function
+              that operates inside your clinic for the period we work together — strategy,
+              orchestration, execution, attribution — and leaves systems your team can run.
+              We work exclusively with founder-led aesthetic and dental clinics in the GCC.
+            </p>
+            <p className="lead" style={{ fontSize: 16, marginBottom: 32 }}>
+              Senior strategic thinking. AI-orchestrated production. SFDA + PDPL compliance posture
+              at every quality gate. Small by design. Eight founder-led clinics per year. By selection.
+            </p>
+            <div style={{ display: "flex", flexDirection: "column", gap: 10 }}>
+              {[
+                ["Focus", "Aesthetic + dental clinics in the GCC — exclusively"],
+                ["Selection", "Eight founder-led clinics per year"],
+                ["Languages", "English · Arabic · French"],
+                ["Markets", "Saudi Arabia · UAE · Kuwait · Qatar"],
+                ["Compliance", "SFDA · PDPL · Maaroof · SAMA-aware by architecture"],
+                ["Legal", "CLINIC GROWTH DEPARTEMENT LTD · Co. 17201670 · England & Wales"],
+              ].map(([label, value], i) => (
+                <div key={i} style={{ display: "flex", gap: 16, fontSize: 14, borderTop: "1px solid var(--border-subtle)", paddingTop: 10 }}>
+                  <span style={{ color: "var(--slate-3)", letterSpacing: "0.06em", textTransform: "uppercase", fontSize: 11, fontWeight: 500, minWidth: 110 }}>{label}</span>
+                  <span style={{ color: "var(--navy-1)" }}>{value}</span>
+                </div>
+              ))}
+            </div>
+          </div>
+          <div
+            style={{
+              borderRadius: 16,
+              overflow: "hidden",
+              boxShadow: "0 24px 64px -16px rgba(10,31,46,0.22), 0 0 0 1px rgba(184,147,90,0.18)",
+            }}
+          >
+            <img
+              src="/images/about-operator.jpg"
+              alt="An operator's morning — premium minimal workspace, AI-orchestrated dashboards, the considered preparation of a growth department"
+              loading="lazy"
+              style={{ width: "100%", height: "auto", display: "block" }}
+            />
+          </div>
+        </div>
+      </div>
+    </section>
+  );
+}
+
+function FounderSection() {
+  const t = useTranslations();
+  return (
+    <section className="section">
+      <div className="container">
+        <div
+          style={{
+            display: "grid",
+            gridTemplateColumns: "minmax(0, 0.9fr) minmax(0, 1.1fr)",
+            gap: 56,
+            alignItems: "center",
+          }}
+          className="founder-grid"
+        >
+          <div
+            style={{
+              borderRadius: 16,
+              overflow: "hidden",
+              boxShadow: "0 24px 64px -16px rgba(10,31,46,0.22), 0 0 0 1px rgba(184,147,90,0.18)",
+              aspectRatio: "3 / 4",
+              backgroundImage: "url(/images/founder-silhouette.jpg)",
+              backgroundSize: "cover",
+              backgroundPosition: "center",
+            }}
+            role="img"
+            aria-label="The founder — a private moment of decision before a meeting, looking out across Riyadh at golden hour"
+          />
+          <div>
+            <Overline>{t("ab_founder_overline")}</Overline>
+            <h2 className="serif-h2" style={{ marginTop: 6 }}>
+              {t("ab_founder_name")}
+              <span style={{ color: "var(--slate-2)", fontStyle: "italic", fontSize: "0.72em", marginLeft: 8 }}>{t("ab_founder_role")}</span>
+            </h2>
+            <p className="lead" style={{ fontSize: 16, marginTop: 18, marginBottom: 16 }}>{t("ab_founder_p1")}</p>
+            <p className="lead" style={{ fontSize: 16, marginBottom: 28 }}>{t("ab_founder_p2")}</p>
+            <div style={{ display: "flex", flexDirection: "column", gap: 10 }}>
+              {[
+                [t("ab_based"), t("ab_based_v")],
+                [t("ab_langs"), t("ab_langs_v")],
+                [t("ab_speaks"), t("ab_speaks_v")],
+              ].map(([label, value], i) => (
+                <div key={i} style={{ display: "flex", gap: 16, fontSize: 14, borderTop: "1px solid var(--border-subtle)", paddingTop: 10 }}>
+                  <span style={{ color: "var(--slate-3)", letterSpacing: "0.06em", textTransform: "uppercase", fontSize: 11, fontWeight: 500, minWidth: 110 }}>{label}</span>
+                  <span style={{ color: "var(--navy-1)" }}>{value}</span>
+                </div>
+              ))}
+            </div>
           </div>
         </div>
       </div>
@@ -152,8 +231,8 @@ function TeamSection() {
           <article className="team-role">
             <div className="role-num">01</div>
             <h3>Strategy &amp; Execution Lead</h3>
-            <p className="role-meta">Founder · ex-European e-commerce</p>
-            <p>Background in scaling DTC brands across European markets. Direct involvement in every clinic engagement — no hand-off to junior staff.</p>
+            <p className="role-meta">Founder · Operator · GCC-focus</p>
+            <p>AI-orchestrated growth stack architect (n8n + Claude + Codex + Gemini). Direct involvement in every clinic engagement — no hand-off to junior staff.</p>
           </article>
 
           <article className="team-role">
@@ -180,8 +259,8 @@ function TeamSection() {
           <article className="team-role">
             <div className="role-num">05</div>
             <h3>Creative Production Network</h3>
-            <p className="role-meta">Curated · Riyadh · Dubai · Milan</p>
-            <p>Vetted photographers, videographers, and designers activated per project need. We don&apos;t carry overhead — we activate the right specialist for the right brief.</p>
+            <p className="role-meta">Curated · Riyadh · Jeddah · Khobar · Dubai</p>
+            <p>Vetted photographers, videographers, and Maaroof-licensed micro-influencers activated per project need. We don&apos;t carry overhead — we activate the right specialist for the right brief.</p>
           </article>
         </div>
 
@@ -221,6 +300,21 @@ function MethodologySection() {
       <div className="container">
         <h2 className="serif-h2">{t("ab_method_h")}</h2>
         <p className="lead">{t("ab_method_lead")}</p>
+        <figure
+          style={{
+            margin: "32px 0 40px",
+            borderRadius: 16,
+            overflow: "hidden",
+            boxShadow: "0 24px 64px -16px rgba(0,0,0,0.4), 0 0 0 1px rgba(184,147,90,0.22)",
+          }}
+        >
+          <img
+            src="/images/methodology-4steps.jpg"
+            alt="The four engines of premium clinic growth — Audit (I), Strategy (II), Build (III), Optimize (IV) — visualised as an artisan's workshop"
+            loading="lazy"
+            style={{ width: "100%", height: "auto", display: "block" }}
+          />
+        </figure>
         <ProcessSteps />
         <div className="method-steps">
           {steps.map((s, i) => (
@@ -309,6 +403,7 @@ export default function AboutPage() {
       <main className="page-enter">
         <AboutHero />
         <WhoWeAreSection />
+        <FounderSection />
         <HowWeDeliverSection />
         <TeamSection />
         <WhySection />

@@ -1178,3 +1178,12 @@ a { color: inherit; text-decoration: none; }
   .how-we-deliver { padding: 64px 0; }
   .team-section { padding: 64px 0; }
 }
+
+/* New sections (WhoWeAre image right, Founder card) — stack on tablet + phone */
+@media (max-width: 1024px) {
+  .who-we-are-grid { grid-template-columns: 1fr !important; gap: 40px !important; }
+  .founder-grid { grid-template-columns: 1fr !important; gap: 40px !important; }
+}
+@media (max-width: 640px) {
+  .who-we-are-grid, .founder-grid { gap: 28px !important; }
+}
